@@ -46,13 +46,13 @@ dependencies = [
     "rich>=13.0.0",
     "questionary>=2.0.0",
     "pydantic>=2.0.0",
-    "pydantic-settings>=2.0.0",
+    "pydantic-settings>=2.14.2",
     "email-validator>=2.0.0",
 ]
 
 [project.optional-dependencies]
 dev = [
-    "pytest>=8.0.0",
+    "pytest>=9.0.3",
     "pytest-cov>=4.0.0",
     "ruff>=0.8.0",
     "mypy>=1.13.0",
@@ -60,8 +60,8 @@ dev = [
 ]
 docs = [
     "mkdocs>=1.6.0",
-    "mkdocs-material>=9.5.0",
-    "pymdown-extensions>=10.0.0",
+    "mkdocs-material>=9.7.7",
+    "pymdown-extensions>=11.0.1",
 ]
 
 [project.scripts]
